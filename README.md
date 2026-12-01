@@ -1,6 +1,6 @@
-# Scorpion Kids
+# Bloomly Kid
 
-A safe, offline AI helper for children aged about 8 to 10. **Scorpy**, a friendly
+A safe, offline AI helper for children aged about 8 to 10. **Bloom**, a friendly
 face, helps with questions, homework, stories, quizzes, maths, spelling and
 pictures, all on your own computer: no account, no cloud, no ads, and nothing
 about your child leaves the machine.
@@ -8,6 +8,10 @@ about your child leaves the machine.
 This is [Scorpion](docs/SCORPION.md), the offline AI assistant and agent, with
 **Kids mode** built in. A grown-up turns it on behind a PIN, and Scorpion then
 opens on a kids screen instead of the grown-up app.
+
+<p align="center">
+  <img src="docs/images/kids-screen.png" alt="The kids screen: Bloom greets Mia by name, seven big tiles (Ask me, Homework, Stories, Quiz, Maths, Spelling, Pictures), a maths question with hint buttons, a microphone button and a text box. Badges show Safe mode, 60 minutes left today and that it works without the internet." width="820">
+</p>
 
 ## What a child can do
 
@@ -19,7 +23,7 @@ opens on a kids screen instead of the grown-up app.
 | **Quiz** | Three questions a round on a topic the child picks, points for right answers and a star for 3 out of 3. |
 | **Maths** | Eight levels, from adding to 20 up to fractions, word problems and bigger sums. |
 | **Spelling** | Four levels of words, said aloud with a clue and a sentence with a gap. |
-| **Pictures** | Describe a picture and Scorpy paints it, with **Make another** for a new version of the same idea. |
+| **Pictures** | Describe a picture and Bloom paints it, with **Make another** for a new version of the same idea. |
 
 The screen is built for small fingers and voice: big tiles, a large microphone
 button, tappable suggestion chips, and replies read aloud. It shows a **Safe
@@ -55,7 +59,7 @@ thrown away.
    name, age and daily time, give 15 more minutes today, see the child's
    **learning progress** (level, stars, accuracy and topics that need practice),
    install the picture maker and see the pictures made, read the child's **chat
-   history**, clear what Scorpy remembers, and **turn off Kids mode**. The parent
+   history**, clear what Bloom remembers, and **turn off Kids mode**. The parent
    zone closes by itself after 15 minutes.
 
 When the day's time runs out, the screen says "see you tomorrow" and new
@@ -78,7 +82,7 @@ so they hold even if the page misbehaves:
 - **Memory.** Kept apart in its own file, holding only a first name and
   interests. Addresses, schools, phone numbers, passwords and the like are
   never saved.
-- **Personal details.** Scorpy never asks for them, doesn't repeat them if the
+- **Personal details.** Bloom never asks for them, doesn't repeat them if the
   child shares them, and points the child to a trusted grown-up.
 - **Everything else waits.** Scheduled agents, check-ins, dreaming and Telegram
   pause while Kids mode is on, and grown-up settings, models, files, connections
@@ -93,7 +97,7 @@ educator review has been done, a language model can still say something odd, and
 the picture checker is a safeguard, not a guarantee. **Keep a grown-up close**,
 especially at first, and read the chat history in Grown-ups now and then. The
 word lists and thresholds are plain code: `src/main/picture-core.js` and
-`src/main/pictures.js` for pictures, `src/main/persona.js` for Scorpy's rules.
+`src/main/pictures.js` for pictures, `src/main/persona.js` for Bloom's rules.
 
 ## Run it
 
@@ -121,7 +125,7 @@ maths and spelling engine, and the picture code (333 pass).
 | Path | What |
 |---|---|
 | `src/main/kids.js` | Kids mode's rules: tool list, limits, time counting, memory filter, history |
-| `src/main/persona.js` | Scorpy's prompt: homework, stories, quiz and safety rules |
+| `src/main/persona.js` | Bloom's prompt: homework, stories, quiz and safety rules |
 | `src/main/practice.js` | Maths and Spelling: questions, answer checking, levels, hints |
 | `src/main/pictures.js`, `picture-core.js` | The picture maker and its checks |
 | `src/renderer/kids.js`, `kids.css` | The kids screen and the parent zone |
